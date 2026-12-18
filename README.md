@@ -56,3 +56,62 @@ Clone Repo về máy mới rồi chạy lệnh sau để nạp toàn bộ Plugin
 ```powershell
 .\scripts\sync_to_antigravity.ps1
 ```
+
+---
+
+## 3. Hướng dẫn cài thêm Phần mềm, Engine & Add-ins mở rộng
+
+### A. Cài thêm phần mềm & CLI hỗ trợ (Windows `winget` / `npm`)
+Nếu bạn muốn mở rộng thêm khả năng xử lý ảnh, AI tự động trong Studio hoặc quản lý gói nhanh hơn:
+
+- **ImageMagick** (xử lý ảnh, tạo chữ/hiệu ứng cho `moviepy` & script đồ họa):
+  ```powershell
+  winget install ImageMagick.ImageMagick -e
+  ```
+- **uv** (trình quản lý môi trường Python tốc độ cao):
+  ```powershell
+  powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  ```
+- **Claude Code CLI** (bật tính năng "AI dựng giúp", "Tạo style", "Tự lồng tiếng" ngay trong giao diện Web **AI Video Studio `:5186`**):
+  ```powershell
+  npm install -g @anthropic-ai/claude-code
+  ```
+- **FFmpeg / Node.js / Python** (trên máy mới chưa có):
+  ```powershell
+  winget install Gyan.FFmpeg OpenJS.NodeJS.LTS Python.Python.3.11 -e
+  ```
+
+### B. Cài thêm các Engine Motion & Edit chuyên sâu (tùy nhu cầu)
+- **Manim** (dựng video giải thích toán học, sơ đồ, LaTeX kiểu 3Blue1Brown):
+  ```powershell
+  python -m pip install manim
+  ```
+- **Remotion** (dựng video Motion Graphics, Dashboard, bản đồ bằng React/TypeScript):
+  ```powershell
+  npx create-video@latest
+  ```
+- **Editly** (ghép video hàng loạt từ file JSON Spec + OpenGL Shaders):
+  ```powershell
+  npm install -g editly
+  ```
+
+### C. Cài thêm Plugins, Skills & Add-ins cho Agent
+1. **Cài từ Antigravity Marketplace:**
+   - Mở **Plugins Manager** trong Antigravity để tìm và cài thêm Plugin / MCP server (ví dụ: `canva`, `gdrive`, `chrome-devtools-plugin`...), hoặc yêu cầu Agent tìm giúp.
+2. **Thêm Skill / Plugin tùy chỉnh vào Repo này:**
+   - Đặt thư mục Skill mới (chứa file `SKILL.md`) vào `skills\<ten-skill>\` hoặc Plugin vào `plugins\<ten-plugin>\`.
+   - Chạy lại lệnh đồng bộ để Agent nhận diện ngay:
+     ```powershell
+     .\scripts\sync_to_antigravity.ps1
+     ```
+   - Lưu lại phiên bản mới vào Git:
+     ```powershell
+     git add .
+     git commit -m "feat: add new skill/plugin"
+     ```
+3. **Nâng cấp AI Video Studio lên bản mới nhất:**
+   - Bấm đúp hoặc chạy `skills\ai-video-studio\update_from_upstream.cmd` (dữ liệu cá nhân tại `%USERPROFILE%\.ai-video-studio` được giữ nguyên).
+
+### D. Tích hợp dịch vụ AI ngoài (TTS, Stock, Render Cloud)
+- Nếu dùng thêm **OpenAI / ElevenLabs / Pexels / Pixabay**, bạn có thể cài thêm thư viện Python (`python -m pip install openai elevenlabs`) và lưu API Key vào biến môi trường Windows (`setx OPENAI_API_KEY "..."`) — **không lưu API key trực tiếp trong file của Repo** để tránh lộ khóa khi đẩy lên Git.
+
