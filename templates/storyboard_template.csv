@@ -1,0 +1,5 @@
+﻿Scene,Time_Start,Time_End,Visual_Type,B_Roll_Source,Voiceover_Text,OnScreen_Title,SFX
+1,00:00,00:03,TalkingHead_SnapZoom,cam_main.mp4,"3 công cụ AI giúp bạn edit video nhanh gấp 5 lần!",3 CÔNG CỤ AI EDIT VIDEO,whoosh_in.wav
+2,00:03,00:08,B_Roll_Muted,broll_timeline.mp4,"Đầu tiên là AI Video Studio chạy ngay trên trình duyệt với 200 khối HyperFrames.",#1 AI VIDEO STUDIO,pop.wav
+3,00:08,00:13,B_Roll_Muted,broll_autocut.mp4,"Thứ hai là Auto-Editor tự động cắt sạch khoảng lặng chỉ bằng 1 dòng lệnh.",#2 AUTO-EDITOR,click.wav
+4,00:13,00:18,TalkingHead_CTA,cam_main.mp4,"Comment chữ VIDEO để nhận trọn bộ Repo cài đặt miễn phí nhé!",COMMENT: VIDEO,bell_cta.wav

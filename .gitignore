@@ -1,0 +1,21 @@
+# Output & temporary media
+output/*.mp4
+output/*.mov
+output/*.wav
+output/*.mp3
+output/*.png
+output/*.jpg
+!output/.gitkeep
+*.log
+
+# Virtual environments & dependencies
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/

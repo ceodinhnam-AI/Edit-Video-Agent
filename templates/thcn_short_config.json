@@ -1,0 +1,24 @@
+{
+  "template_name": "Edit_Video_THCN_Template_02",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "speed_multiplier": 1.2,
+  "snap_punch_zoom": {
+    "scale_min": 1.5,
+    "scale_max": 2.0,
+    "frames_in": 2,
+    "hold_seconds": 0.8,
+    "frames_out": 2
+  },
+  "broll_ratio": 0.7,
+  "broll_muted": true,
+  "background_music_ducking_db": -22,
+  "subtitle_encoding": "utf-8-sig",
+  "safe_zone_reels": {
+    "x_min": 64,
+    "x_max": 896,
+    "y_top_min": 148,
+    "y_bottom_max": 1244
+  }
+}
