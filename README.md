@@ -13,6 +13,7 @@ Repo đóng gói trọn bộ **Công cụ, Plugins, Skills, Biểu mẫu (Templa
 | **`templates/`** | Biểu mẫu chuẩn | `video_brief_template.md` (Phiếu đặt hàng video), `storyboard_template.csv` (Kịch bản phân cảnh), `thcn_short_config.json` (Thông số chuẩn Shorts/Reels THCN). |
 | **`scripts/`** | Script vận hành | `check_env.ps1` (Kiểm tra môi trường), `setup_env.ps1` (Cài đặt thư viện còn thiếu), `sync_to_antigravity.ps1` (Đồng bộ sang máy mới). |
 | **`tools/`** | Công cụ QA | `qa_video.py` (Kiểm định MP4 qua `ffprobe`, trích 3 frame PNG & kiểm tra encoding `utf-8-sig` cho `.srt`/`.csv`). |
+| **`docs/`** | [QUY_TRINH_CAI_DAT_TUNG_BUOC.md](docs/QUY_TRINH_CAI_DAT_TUNG_BUOC.md) | Quy trình cài đặt chuẩn từng bước (Bước 1 → Bước 7) cho máy mới hoặc cài bổ sung. |
 | **`output/`** | Thư mục xuất | Nơi lưu video `.mp4` thành phẩm và `qa_frames/` (đã được cấu hình `.gitignore` để không đẩy file media nặng lên Git). |
 
 ---
